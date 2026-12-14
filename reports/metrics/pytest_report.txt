@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.4, pytest-9.2.0, pluggy-1.7.0 -- /Users/rohitmahendran/Documents/Spotter_Freight_Rate_Prediction/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/rohitmahendran/Documents/Spotter_Freight_Rate_Prediction
+collecting ... collected 10 items
+
+tests/test_data.py::test_train_test_schema_and_target PASSED             [ 10%]
+tests/test_data.py::test_validation_schema_and_ids PASSED                [ 20%]
+tests/test_data.py::test_december_raw_inputs_unchanged PASSED            [ 30%]
+tests/test_predictions.py::test_saved_model_reload_and_inference PASSED  [ 40%]
+tests/test_predictions.py::test_validation_predictions_csv_schema_and_values PASSED [ 50%]
+tests/test_predictions.py::test_december_predictions_csv_schema_and_fixed_inputs PASSED [ 60%]
+tests/test_preprocessing.py::test_negative_and_missing_weight_cleaning PASSED [ 70%]
+tests/test_preprocessing.py::test_city_coordinate_mapper_fills_december_coords PASSED [ 80%]
+tests/test_preprocessing.py::test_feature_engineering_produces_finite_values PASSED [ 90%]
+tests/test_scorer_outputs.py::test_official_scorer_passes_and_creates_chart PASSED [100%]
+
+============================== 10 passed in 5.79s ==============================

@@ -1,0 +1,617 @@
+{
+  "train_profile": {
+    "name": "train_test",
+    "rows": 48000,
+    "columns": 14,
+    "column_names": [
+      "load_id",
+      "pickup",
+      "delivery",
+      "pickup_lat",
+      "pickup_lon",
+      "delivery_lat",
+      "delivery_lon",
+      "distance",
+      "equipment",
+      "weight",
+      "date",
+      "market_index",
+      "quote_signal",
+      "posted_rate"
+    ],
+    "dtypes": {
+      "load_id": "object",
+      "pickup": "object",
+      "delivery": "object",
+      "pickup_lat": "float64",
+      "pickup_lon": "float64",
+      "delivery_lat": "float64",
+      "delivery_lon": "float64",
+      "distance": "float64",
+      "equipment": "object",
+      "weight": "float64",
+      "date": "object",
+      "market_index": "float64",
+      "quote_signal": "float64",
+      "posted_rate": "float64"
+    },
+    "missing_counts": {
+      "load_id": 0,
+      "pickup": 0,
+      "delivery": 0,
+      "pickup_lat": 0,
+      "pickup_lon": 0,
+      "delivery_lat": 0,
+      "delivery_lon": 0,
+      "distance": 0,
+      "equipment": 0,
+      "weight": 300,
+      "date": 0,
+      "market_index": 374,
+      "quote_signal": 0,
+      "posted_rate": 0
+    },
+    "missing_pct": {
+      "load_id": 0.0,
+      "pickup": 0.0,
+      "delivery": 0.0,
+      "pickup_lat": 0.0,
+      "pickup_lon": 0.0,
+      "delivery_lat": 0.0,
+      "delivery_lon": 0.0,
+      "distance": 0.0,
+      "equipment": 0.0,
+      "weight": 0.625,
+      "date": 0.0,
+      "market_index": 0.779,
+      "quote_signal": 0.0,
+      "posted_rate": 0.0
+    },
+    "exact_duplicate_rows": 0,
+    "duplicate_load_id": 0,
+    "negative_counts": {
+      "pickup_lat": 0,
+      "pickup_lon": 48000,
+      "delivery_lat": 0,
+      "delivery_lon": 48000,
+      "distance": 0,
+      "weight": 292,
+      "market_index": 0,
+      "quote_signal": 0,
+      "posted_rate": 0
+    },
+    "zero_counts": {
+      "pickup_lat": 0,
+      "pickup_lon": 0,
+      "delivery_lat": 0,
+      "delivery_lon": 0,
+      "distance": 0,
+      "weight": 0,
+      "market_index": 0,
+      "quote_signal": 0,
+      "posted_rate": 0
+    },
+    "date_min": "2025-01-01",
+    "date_max": "2025-10-31",
+    "invalid_dates": 0,
+    "unique_dates": 304,
+    "unique_pickup": 64,
+    "unique_delivery": 64,
+    "unique_equipment": 3
+  },
+  "validation_profile": {
+    "name": "validation",
+    "rows": 12000,
+    "columns": 13,
+    "column_names": [
+      "load_id",
+      "pickup",
+      "delivery",
+      "pickup_lat",
+      "pickup_lon",
+      "delivery_lat",
+      "delivery_lon",
+      "distance",
+      "equipment",
+      "weight",
+      "date",
+      "market_index",
+      "quote_signal"
+    ],
+    "dtypes": {
+      "load_id": "object",
+      "pickup": "object",
+      "delivery": "object",
+      "pickup_lat": "float64",
+      "pickup_lon": "float64",
+      "delivery_lat": "float64",
+      "delivery_lon": "float64",
+      "distance": "float64",
+      "equipment": "object",
+      "weight": "float64",
+      "date": "object",
+      "market_index": "float64",
+      "quote_signal": "float64"
+    },
+    "missing_counts": {
+      "load_id": 0,
+      "pickup": 0,
+      "delivery": 0,
+      "pickup_lat": 0,
+      "pickup_lon": 0,
+      "delivery_lat": 0,
+      "delivery_lon": 0,
+      "distance": 0,
+      "equipment": 0,
+      "weight": 165,
+      "date": 0,
+      "market_index": 249,
+      "quote_signal": 0
+    },
+    "missing_pct": {
+      "load_id": 0.0,
+      "pickup": 0.0,
+      "delivery": 0.0,
+      "pickup_lat": 0.0,
+      "pickup_lon": 0.0,
+      "delivery_lat": 0.0,
+      "delivery_lon": 0.0,
+      "distance": 0.0,
+      "equipment": 0.0,
+      "weight": 1.375,
+      "date": 0.0,
+      "market_index": 2.075,
+      "quote_signal": 0.0
+    },
+    "exact_duplicate_rows": 0,
+    "duplicate_load_id": 0,
+    "negative_counts": {
+      "pickup_lat": 0,
+      "pickup_lon": 12000,
+      "delivery_lat": 0,
+      "delivery_lon": 12000,
+      "distance": 0,
+      "weight": 145,
+      "market_index": 0,
+      "quote_signal": 0
+    },
+    "zero_counts": {
+      "pickup_lat": 0,
+      "pickup_lon": 0,
+      "delivery_lat": 0,
+      "delivery_lon": 0,
+      "distance": 0,
+      "weight": 0,
+      "market_index": 0,
+      "quote_signal": 0
+    },
+    "date_min": "2025-11-01",
+    "date_max": "2025-12-31",
+    "invalid_dates": 0,
+    "unique_dates": 61,
+    "unique_pickup": 72,
+    "unique_delivery": 72,
+    "unique_equipment": 3
+  },
+  "december_profile": {
+    "name": "december_chart_inputs",
+    "rows": 31,
+    "columns": 7,
+    "column_names": [
+      "pickup",
+      "delivery",
+      "distance",
+      "equipment",
+      "weight",
+      "date",
+      "predicted_rate"
+    ],
+    "dtypes": {
+      "pickup": "object",
+      "delivery": "object",
+      "distance": "int64",
+      "equipment": "object",
+      "weight": "int64",
+      "date": "object",
+      "predicted_rate": "float64"
+    },
+    "missing_counts": {
+      "pickup": 0,
+      "delivery": 0,
+      "distance": 0,
+      "equipment": 0,
+      "weight": 0,
+      "date": 0,
+      "predicted_rate": 31
+    },
+    "missing_pct": {
+      "pickup": 0.0,
+      "delivery": 0.0,
+      "distance": 0.0,
+      "equipment": 0.0,
+      "weight": 0.0,
+      "date": 0.0,
+      "predicted_rate": 100.0
+    },
+    "exact_duplicate_rows": 0,
+    "duplicate_load_id": 0,
+    "negative_counts": {
+      "distance": 0,
+      "weight": 0,
+      "predicted_rate": 0
+    },
+    "zero_counts": {
+      "distance": 0,
+      "weight": 0,
+      "predicted_rate": 0
+    },
+    "date_min": "2025-12-01",
+    "date_max": "2025-12-31",
+    "invalid_dates": 0,
+    "unique_dates": 31,
+    "unique_pickup": 1,
+    "unique_delivery": 1,
+    "unique_equipment": 1
+  },
+  "target_stats": {
+    "count": 48000.0,
+    "mean": 2373.9807,
+    "std": 1486.4932,
+    "min": 57.22,
+    "1%": 327.1688,
+    "5%": 599.7385,
+    "25%": 1251.555,
+    "50%": 2030.76,
+    "75%": 3330.75,
+    "95%": 4953.7665,
+    "99%": 5972.834,
+    "max": 25533.0
+  },
+  "correlations_with_posted_rate": {
+    "posted_rate": 1.0,
+    "distance": 0.90852,
+    "quote_x_dist": 0.89869,
+    "weight": 0.03484,
+    "market_index": 0.03417,
+    "rate_per_mile": 0.00315,
+    "quote_signal": -0.03986,
+    "pickup_lat": -0.09087,
+    "delivery_lat": -0.09197,
+    "pickup_lon": -0.25506,
+    "delivery_lon": -0.25709
+  },
+  "anomalies": {
+    "train_negative_weights": 292,
+    "train_negative_weight_min": -47500.0,
+    "val_negative_weights": 145,
+    "val_negative_weight_min": -47500.0,
+    "train_weight_over_80k": 0,
+    "val_weight_over_80k": 0,
+    "train_nonpositive_distance": 0,
+    "val_nonpositive_distance": 0,
+    "train_pickup_coord_multiplicity_max": 1,
+    "train_delivery_coord_multiplicity_max": 1
+  },
+  "generalization_checks": {
+    "unseen_pickups_in_val": [
+      "Allentown",
+      "Charlotte",
+      "Chicago",
+      "Jackson",
+      "Knoxville",
+      "Laredo",
+      "Norfolk",
+      "San Diego"
+    ],
+    "unseen_deliveries_in_val": [
+      "Allentown",
+      "Charlotte",
+      "Chicago",
+      "Jackson",
+      "Knoxville",
+      "Laredo",
+      "Norfolk",
+      "San Diego"
+    ],
+    "unseen_equipment_in_val": [],
+    "train_unique_routes": 4014,
+    "val_unique_routes": 4214,
+    "unseen_routes_in_val": 736,
+    "lexington_fort_wayne_train_count": 32,
+    "lexington_fort_wayne_val_count": 12,
+    "distance_to_haversine_ratio": {
+      "count": 48000.0,
+      "mean": 1.1947,
+      "std": 0.1435,
+      "min": 1.0581,
+      "25%": 1.1648,
+      "50%": 1.1822,
+      "75%": 1.2048,
+      "max": 9.6349
+    }
+  },
+  "monthly_stats": {
+    "1": {
+      "posted_rate": 2255.967,
+      "rate_per_mile": 2.1002,
+      "market_index": 0.9267,
+      "quote_signal": 2.0684
+    },
+    "2": {
+      "posted_rate": 2273.8048,
+      "rate_per_mile": 2.1229,
+      "market_index": 0.996,
+      "quote_signal": 2.0971
+    },
+    "3": {
+      "posted_rate": 2372.2681,
+      "rate_per_mile": 2.2061,
+      "market_index": 1.0729,
+      "quote_signal": 2.1795
+    },
+    "4": {
+      "posted_rate": 2372.1623,
+      "rate_per_mile": 2.2103,
+      "market_index": 1.2076,
+      "quote_signal": 1.9634
+    },
+    "5": {
+      "posted_rate": 2421.7763,
+      "rate_per_mile": 2.2601,
+      "market_index": 1.3015,
+      "quote_signal": 1.9128
+    },
+    "6": {
+      "posted_rate": 2497.0301,
+      "rate_per_mile": 2.3325,
+      "market_index": 1.2803,
+      "quote_signal": 2.296
+    },
+    "7": {
+      "posted_rate": 2415.162,
+      "rate_per_mile": 2.256,
+      "market_index": 1.2009,
+      "quote_signal": 1.923
+    },
+    "8": {
+      "posted_rate": 2338.4077,
+      "rate_per_mile": 2.1886,
+      "market_index": 0.9815,
+      "quote_signal": 2.0522
+    },
+    "9": {
+      "posted_rate": 2406.374,
+      "rate_per_mile": 2.2297,
+      "market_index": 0.893,
+      "quote_signal": 2.1998
+    },
+    "10": {
+      "posted_rate": 2379.0514,
+      "rate_per_mile": 2.2398,
+      "market_index": 0.9575,
+      "quote_signal": 1.9428
+    }
+  },
+  "dayofweek_stats": {
+    "0": {
+      "posted_rate": 2349.3087,
+      "rate_per_mile": 2.1964,
+      "market_index": 0.9996
+    },
+    "1": {
+      "posted_rate": 2372.8906,
+      "rate_per_mile": 2.2134,
+      "market_index": 1.0754
+    },
+    "2": {
+      "posted_rate": 2405.0867,
+      "rate_per_mile": 2.2484,
+      "market_index": 1.1532
+    },
+    "3": {
+      "posted_rate": 2403.2656,
+      "rate_per_mile": 2.2446,
+      "market_index": 1.179
+    },
+    "4": {
+      "posted_rate": 2376.8499,
+      "rate_per_mile": 2.2149,
+      "market_index": 1.1343
+    },
+    "5": {
+      "posted_rate": 2373.7143,
+      "rate_per_mile": 2.1957,
+      "market_index": 1.0475
+    },
+    "6": {
+      "posted_rate": 2335.0732,
+      "rate_per_mile": 2.1923,
+      "market_index": 0.9886
+    }
+  },
+  "numeric_summary_train": {
+    "pickup_lat": {
+      "count": 48000.0,
+      "mean": 35.6475,
+      "std": 4.3153,
+      "min": 28.3576,
+      "25%": 31.9869,
+      "50%": 35.2948,
+      "75%": 39.411,
+      "max": 44.303
+    },
+    "pickup_lon": {
+      "count": 48000.0,
+      "mean": -90.929,
+      "std": 13.4824,
+      "min": -121.6985,
+      "25%": -98.4006,
+      "50%": -88.0892,
+      "75%": -83.2851,
+      "max": -69.5
+    },
+    "delivery_lat": {
+      "count": 48000.0,
+      "mean": 35.6412,
+      "std": 4.3172,
+      "min": 28.3576,
+      "25%": 31.9869,
+      "50%": 35.2948,
+      "75%": 39.411,
+      "max": 44.303
+    },
+    "delivery_lon": {
+      "count": 48000.0,
+      "mean": -90.8573,
+      "std": 13.4766,
+      "min": -121.6985,
+      "25%": -98.4006,
+      "50%": -87.5287,
+      "75%": -83.2851,
+      "max": -69.5
+    },
+    "distance": {
+      "count": 48000.0,
+      "mean": 1135.8567,
+      "std": 728.5644,
+      "min": 70.0,
+      "25%": 550.4,
+      "50%": 953.3,
+      "75%": 1645.525,
+      "max": 3439.8
+    },
+    "weight": {
+      "count": 47700.0,
+      "mean": 31028.844,
+      "std": 9391.4406,
+      "min": -47500.0,
+      "25%": 25800.0,
+      "50%": 31436.5,
+      "75%": 37018.0,
+      "max": 47500.0
+    },
+    "market_index": {
+      "count": 47626.0,
+      "mean": 1.0834,
+      "std": 0.1681,
+      "min": 0.6764,
+      "25%": 0.9497,
+      "50%": 1.0558,
+      "75%": 1.2196,
+      "max": 1.4678
+    },
+    "quote_signal": {
+      "count": 48000.0,
+      "mean": 2.0625,
+      "std": 0.2914,
+      "min": 0.6923,
+      "25%": 1.891,
+      "50%": 2.0558,
+      "75%": 2.2217,
+      "max": 3.6104
+    },
+    "posted_rate": {
+      "count": 48000.0,
+      "mean": 2373.9807,
+      "std": 1486.4932,
+      "min": 57.22,
+      "25%": 1251.555,
+      "50%": 2030.76,
+      "75%": 3330.75,
+      "max": 25533.0
+    }
+  },
+  "numeric_summary_val": {
+    "pickup_lat": {
+      "count": 12000.0,
+      "mean": 35.5742,
+      "std": 4.367,
+      "min": 25.5,
+      "25%": 31.9869,
+      "50%": 35.2948,
+      "75%": 39.411,
+      "max": 44.303
+    },
+    "pickup_lon": {
+      "count": 12000.0,
+      "mean": -90.7249,
+      "std": 13.4116,
+      "min": -121.6985,
+      "25%": -97.2268,
+      "50%": -87.5287,
+      "75%": -82.7838,
+      "max": -69.5
+    },
+    "delivery_lat": {
+      "count": 12000.0,
+      "mean": 35.6095,
+      "std": 4.3518,
+      "min": 25.5,
+      "25%": 32.0093,
+      "50%": 35.2948,
+      "75%": 39.411,
+      "max": 44.303
+    },
+    "delivery_lon": {
+      "count": 12000.0,
+      "mean": -90.9135,
+      "std": 13.6247,
+      "min": -121.6985,
+      "25%": -98.4006,
+      "50%": -87.5287,
+      "75%": -82.7838,
+      "max": -69.5
+    },
+    "distance": {
+      "count": 12000.0,
+      "mean": 1141.7731,
+      "std": 732.3338,
+      "min": 70.0,
+      "25%": 556.1,
+      "50%": 953.6,
+      "75%": 1670.5,
+      "max": 3325.7
+    },
+    "weight": {
+      "count": 11835.0,
+      "mean": 30506.6362,
+      "std": 10572.5905,
+      "min": -47500.0,
+      "25%": 25493.0,
+      "50%": 31193.0,
+      "75%": 36843.5,
+      "max": 47500.0
+    },
+    "market_index": {
+      "count": 11751.0,
+      "mean": 0.9269,
+      "std": 0.0741,
+      "min": 0.7236,
+      "25%": 0.8639,
+      "50%": 0.9229,
+      "75%": 0.9924,
+      "max": 1.099
+    },
+    "quote_signal": {
+      "count": 12000.0,
+      "mean": 2.0513,
+      "std": 0.2198,
+      "min": 1.2348,
+      "25%": 1.9035,
+      "50%": 2.0512,
+      "75%": 2.2,
+      "max": 2.8964
+    }
+  },
+  "chart_paths": [
+    "/Users/rohitmahendran/Documents/Spotter_Freight_Rate_Prediction/reports/eda/01_target_distribution.png",
+    "/Users/rohitmahendran/Documents/Spotter_Freight_Rate_Prediction/reports/eda/02_numerical_distributions.png",
+    "/Users/rohitmahendran/Documents/Spotter_Freight_Rate_Prediction/reports/eda/03_missing_values.png",
+    "/Users/rohitmahendran/Documents/Spotter_Freight_Rate_Prediction/reports/eda/04_correlation_heatmap.png",
+    "/Users/rohitmahendran/Documents/Spotter_Freight_Rate_Prediction/reports/eda/05_equipment_analysis.png",
+    "/Users/rohitmahendran/Documents/Spotter_Freight_Rate_Prediction/reports/eda/06_distance_weight_outliers.png",
+    "/Users/rohitmahendran/Documents/Spotter_Freight_Rate_Prediction/reports/eda/07_date_trends.png",
+    "/Users/rohitmahendran/Documents/Spotter_Freight_Rate_Prediction/reports/eda/08_location_analysis.png",
+    "/Users/rohitmahendran/Documents/Spotter_Freight_Rate_Prediction/reports/eda/09_target_vs_features.png"
+  ]
+}
