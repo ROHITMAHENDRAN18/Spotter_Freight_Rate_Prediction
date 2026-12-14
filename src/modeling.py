@@ -50,15 +50,20 @@ class FreightRateModel(BaseEstimator, RegressorMixin):
             ]
         )
 
+    def _clean_distance_array(self, X: pd.DataFrame) -> np.ndarray:
+        cleaner = self.feature_pipeline_.named_steps["clean"]
+        fallback = getattr(cleaner, "distance_median_", 950.0)
+        dist = pd.to_numeric(X["distance"], errors="coerce")
+        dist = dist.where(dist > 0, fallback).fillna(fallback)
+        return np.clip(dist.to_numpy(dtype=float), 1.0, None)
+
     def fit(self, X: pd.DataFrame, y: pd.Series | np.ndarray) -> "FreightRateModel":
         self.feature_pipeline_ = self._build_feature_pipeline()
         X_trans = self.feature_pipeline_.fit_transform(X, y)
 
         y_arr = np.asarray(y, dtype=float)
         if self.predict_rate_per_mile:
-            dist = pd.to_numeric(X["distance"], errors="coerce").to_numpy(dtype=float)
-            dist = np.clip(dist, 1.0, None)
-            target = y_arr / dist
+            target = y_arr / self._clean_distance_array(X)
         else:
             target = y_arr
 
@@ -71,9 +76,7 @@ class FreightRateModel(BaseEstimator, RegressorMixin):
         raw_pred = np.asarray(self.regressor_.predict(X_trans), dtype=float)
 
         if self.predict_rate_per_mile:
-            dist = pd.to_numeric(X["distance"], errors="coerce").to_numpy(dtype=float)
-            dist = np.clip(dist, 1.0, None)
-            preds = raw_pred * dist
+            preds = raw_pred * self._clean_distance_array(X)
         else:
             preds = raw_pred
 

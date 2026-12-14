@@ -15,4 +15,4 @@ tests/test_preprocessing.py::test_city_coordinate_mapper_fills_december_coords P
 tests/test_preprocessing.py::test_feature_engineering_produces_finite_values PASSED [ 90%]
 tests/test_scorer_outputs.py::test_official_scorer_passes_and_creates_chart PASSED [100%]
 
-============================== 10 passed in 5.79s ==============================
+============================== 10 passed in 6.78s ==============================

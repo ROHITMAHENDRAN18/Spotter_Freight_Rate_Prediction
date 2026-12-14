@@ -1,20 +1,7 @@
 # Official Spotter scorer requirements (preserved)
-# Official Spotter scorer requirements (preserved)
 matplotlib>=3.8,<4
 numpy>=1.26,<3
 pandas>=2.0,<3
-
-# Modeling, preprocessing, and analytics
-scikit-learn>=1.5,<2
-scipy>=1.13,<2
-seaborn>=0.13,<1
-joblib>=1.4,<2
-python-dateutil>=2.8,<5
-xgboost>=2.0,<4
-
-# Reporting and automated testing
-reportlab>=4.0,<6
-pytest>=8.0,<10
 
 # Modeling, preprocessing, and analytics
 scikit-learn>=1.5,<2
